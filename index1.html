@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalpana | Portfolio</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+    <script src="https://kit.fontawesome.com/64d58efce2.js" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</head>
+<body>
+    <!-- ===== HEADER ===== -->
+    <header>
+        <a href="#" class="logo">Kalpana</a>
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <div class="menu-icon" onclick="toggleMenu()">&#9776;</div>
+    </header>
+
+    <!-- ===== HOME ===== -->
+    <section class="home" id="home">
+        <div class="home-content">
+            <h1>Hi, I'm <span>Kalpana</span></h1>
+            <h3>Aspiring <span>Full-Stack Developer</span></h3>
+            <p>
+                Passionate about front-end Development, programming, and problem solving. Excited to build creative projects and grow my skills.
+            </p>
+
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/l-kalpana" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://github.com/Kalpana137" target="_blank"><i class="fa-brands fa-github"></i></a>
+                <a href="mailto:kalpanalingubotu@gmail.com" target="_blank"><i class="fab fa-envelope"></i></a>
+            </div>
+            <a href="mailto:your-email@gmail.com" class="btn">Hire Me</a>
+        </div>
+
+        <div class="home-img">
+            <img src="mee1.jpg" alt="profile">
+        </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about" id="about">
+        <h2 class="heading">About <span>Me</span></h2>
+        <p>
+            I’m a beginner programmer passionate about HTML, CSS, JavaScript, experienced in backend development using Java.   
+            Currently, I’m focusing on improving my technical and communication skills to prepare for placement opportunities.  
+            I enjoy building small projects in HTML, CSS, JavaScript, and Java to practice my skills.
+        </p>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="skills" id="skills">
+        <h2 class="heading">My <span>Skills</span></h2>
+        <div class="skill">
+      <i class="fa-brands fa-html5" title="HTML5"></i>
+      <div class="progress">
+        <div class="progress-bar html-bar">90%</div>
+      </div>
+    </div>
+
+    <div class="skill">
+      <i class="fa-brands fa-css3-alt" title="CSS3"></i>
+      <div class="progress">
+        <div class="progress-bar css-bar">80%</div>
+      </div>
+    </div>
+
+    <div class="skill">
+      <i class="fa-brands fa-js" title="JavaScript"></i>
+      <div class="progress">
+        <div class="progress-bar js-bar">75%</div>
+      </div>
+    </div>
+
+    <div class="skill">
+      <i class="fa-brands fa-java" title="Java"></i>
+      <div class="progress">
+        <div class="progress-bar java-bar">87%</div>
+      </div>
+    </div>
+
+    <div class="skill">
+      <span class="icon" style="color:#d9dfe2">🛢</span>
+      <div class="progress">
+        <div class="progress-bar mysql-bar">80%</div>
+      </div>
+    </div>
+
+      <div class="skill">
+        <span class="icon" style="color:#d9dfe2">C</span>
+        <div class="progress">
+            <div class="progress-bar c-bar">70%</div>
+        </div>
+    </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+     <section class="projects" id="projects">
+    <h2 class="heading">My <span>Projects</span></h2>
+    
+    <!-- Project 1: Cloud Storage -->
+  <div class="card">
+    <img src="cloud.jpg" alt="Cloud Storage">
+    <h2>Secure and Verifiable Data Schema in Cloud Storage</h2>
+    <button class="view-btn" onclick="toggleInfo('info1')">View</button>
+    <p id="info1">
+      <b>-Overview:</b> Designed a scheme ensuring secure data management in cloud storage involving User, Author, TTP, and Cloud Server.<br>
+      <b>-Focus:</b> Confidentiality, integrity, access control.
+
+    </p>
+  </div>
+
+  <!-- Project 2: Online Cab Booking -->
+  <div class="card">
+    <img src="cab.jpg" alt="Cab Booking">
+    <h2>Online Cab Booking System</h2>
+    <button class="view-btn" onclick="toggleInfo('info2')">View</button>
+    <p id="info2">
+      <b>-Overview:</b> System for managing online taxi bookings.<br>
+      <b>-Features:</b> Booking management, user interfaces.
+    </p>
+  </div>
+</section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact" id="contact">
+        <h2 class="heading">Contact <span>Me</span></h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <p>© 2025 Kalpana | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
